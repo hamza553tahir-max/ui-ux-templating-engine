@@ -1,0 +1,12 @@
+{
+  "id": "event-night",
+  "name": "Event Night",
+  "extends": "dark",
+  "mode": "dark",
+  "description": "Dark theme with a hot pink accent, derived from the built-in dark theme.",
+  "tokens": {
+    "colors": { "primary": "#ff4f9a", "primaryContrast": "#16080f", "accent": "#ffd166" },
+    "typography": { "fontFamily": { "heading": "\"Space Grotesk\", Inter, system-ui, sans-serif" } },
+    "radius": { "md": "14px", "lg": "22px" }
+  }
+}

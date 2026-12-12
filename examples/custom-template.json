@@ -1,0 +1,56 @@
+{
+  "id": "event-launch",
+  "name": "Event Launch",
+  "category": "landing",
+  "description": "One-page event site with countdown-style hero, agenda, speakers and FAQ.",
+  "version": 1,
+  "theme": "event-night",
+  "layout": "full-width",
+  "data": {
+    "event": "Frontend Summit",
+    "city": "Lisbon",
+    "showSponsors": false,
+    "speakers": [
+      { "name": "Ana Silva", "talk": "Design tokens at scale" },
+      { "name": "Kenji Mori", "talk": "Accessible drag and drop" }
+    ]
+  },
+  "settings": {
+    "seo": { "title": "{{ data.event }} · {{ data.city }}", "description": "Two days of talks about building for the web." }
+  },
+  "sections": [
+    {
+      "component": "Hero",
+      "props": {
+        "badge": "June 12–13 · {{ data.city }}",
+        "title": "{{ data.event }}",
+        "subtitle": "Two days of talks about design systems, performance and accessibility.",
+        "primaryText": "Get tickets",
+        "secondaryText": "See the agenda",
+        "layout": "centered"
+      }
+    },
+    {
+      "type": "container",
+      "content": { "htmlTag": "section" },
+      "advanced": { "cssId": "speakers", "padding": { "desktop": "80px 24px 80px 24px", "mobile": "48px 20px 48px 20px" } },
+      "children": [
+        { "type": "heading", "content": { "text": "Speakers", "htmlTag": "h2" }, "styles": { "textAlign": "center" } },
+        {
+          "type": "card",
+          "repeat": { "source": "data.speakers", "as": "speaker" },
+          "children": [
+            { "type": "heading", "content": { "text": "{{ speaker.name }}", "htmlTag": "h3" } },
+            { "type": "text", "content": { "text": "{{ speaker.talk }}" } }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "logo-cloud",
+      "advanced": { "condition": "data.showSponsors" }
+    },
+    { "type": "faq" },
+    { "type": "footer", "content": { "logoText": "{{ data.event }}" } }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "corporate",
+  "name": "Corporate",
+  "mode": "light",
+  "description": "Trustworthy navy and teal with a serif display face.",
+  "tokens": {
+    "colors": {
+      "primary": "#1e3a8a",
+      "secondary": "#475569",
+      "accent": "#0f766e",
+      "background": "#ffffff",
+      "surface": "#f3f6fb",
+      "surfaceAlt": "#e6edf8",
+      "text": "#334155",
+      "heading": "#0b1f4d",
+      "border": "#d9e1ee"
+    },
+    "typography": {
+      "fontFamily": { "heading": "Georgia, \"Times New Roman\", serif" },
+      "fontWeight": { "heading": "700" }
+    },
+    "radius": { "button": "4px", "card": "6px" }
+  }
+}

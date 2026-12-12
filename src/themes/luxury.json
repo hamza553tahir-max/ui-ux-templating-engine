@@ -1,0 +1,27 @@
+{
+  "id": "luxury",
+  "name": "Luxury",
+  "mode": "dark",
+  "description": "Deep charcoal with champagne gold and elegant serif type.",
+  "tokens": {
+    "colors": {
+      "primary": "#c9a45c",
+      "primaryContrast": "#14110d",
+      "secondary": "#a8a29e",
+      "accent": "#e7c98a",
+      "background": "#110f0c",
+      "surface": "#1a1713",
+      "surfaceAlt": "#24201a",
+      "text": "#d6d3d1",
+      "textMuted": "#a8a29e",
+      "heading": "#faf7f2",
+      "border": "#3a332a"
+    },
+    "typography": {
+      "fontFamily": { "heading": "\"Playfair Display\", Didot, Georgia, serif" },
+      "fontWeight": { "heading": "500" },
+      "letterSpacing": { "wide": "0.22em" }
+    },
+    "radius": { "button": "0", "card": "2px" }
+  }
+}
